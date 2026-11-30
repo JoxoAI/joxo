@@ -50,7 +50,7 @@ joxo codex      # Codex
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="media/app-iphone-dark.webp">
-    <img src="media/app-iphone-light.webp" alt="The Joxo iPhone app: sessions that need you, sessions working, and work done today" width="300">
+    <img src="media/app-iphone-light.webp" alt="The Joxo iPhone app: sessions that need you, sessions working, and work done today" width="320">
   </picture>
 </p>
 
