@@ -3,7 +3,7 @@
   "name": "ai.joxo/joxo",
   "title": "Joxo",
   "description": "One shared project for a team's coding agents: decisions, a task board and handoffs.",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "websiteUrl": "https://joxo.ai",
   "repository": {
     "url": "https://github.com/JoxoAI/joxo",
