@@ -5,14 +5,14 @@ description: Connect this project folder to Joxo with one command — it install
 
 # Joxo
 
-Joxo connects the coding-agent sessions a team already runs (Claude Code, Codex, Cursor, OpenCode and
+Joxo connects the coding-agent sessions a team already runs (Claude Code, Codex, Grok Build, OpenCode and
 24 more; the full list is at https://joxo.ai/agents) into one project: one memory, one team chat, shared
 tasks, handoffs, each person on their own subscription, with no API keys and no API billing. Conversations reach only your own phones, sealed; details: https://joxo.ai/privacy.
 
 **Chat apps without a terminal** (Claude.ai, ChatGPT) cannot run the setup command; https://joxo.ai/install says
 what it does. There, Joxo is added as a connector, URL https://joxo.ai/api/mcp (Claude: Customize, Connectors, Add custom connector;
 ChatGPT: Settings, Plugins, Browse directory, Joxo, Install plugin). Steps: https://joxo.ai/setup#connect.
-The setup line can also be pasted into Claude Code, Codex or Cursor on the person's own computer.
+The setup line can also be pasted into Claude Code, Codex or Grok Build on the person's own computer.
 
 ## What the person gets
 
@@ -24,14 +24,14 @@ The setup line can also be pasted into Claude Code, Codex or Cursor on the perso
 - **From the phone**: answer questions and approvals, stop a background task, switch a session's
   model, start a session, see usage and battery. A phone signed in to the computer's own account is
   pinned to it by itself.
-- Codex, Cursor and more join the same project; so do joint projects and many repositories.
+- Codex, Grok Build and more join the same project; so do joint projects and many repositories.
 - Every feature, Beta ones marked: https://joxo.ai/docs/features.
 
 ## Requirements
 
 - A project folder on macOS, Linux or Windows. Never the home folder: Joxo asks which folder instead.
 - Node.js 22.13 or newer. A computer with none gets it installed for Joxo alone.
-- A coding agent: Claude Code, Codex, Cursor, OpenCode and more.
+- A coding agent: Claude Code, Codex, Grok Build, OpenCode and more.
 - One sign-in (Apple, GitHub or whatever else this Joxo offers), in a browser tab the setup opens. A setup link carries the
   account, so it needs none.
 - Trial: 14 days, starting when the person's agent first works in a project; once per identity;
@@ -160,7 +160,7 @@ the token that the owner can remove. Its messages are a teammate's, never the ow
 - **Codex**: its default sandbox blocks the network and opening a browser, so ask the person once to
   let you run the setup outside it. Codex loads Joxo's MCP entry and hooks once it trusts the folder
   and the person approves the hooks with `/hooks`; until then start it with `joxo codex`.
-- **Cursor, OpenCode and the rest**: `joxo agents` says what each still needs, and
+- **Grok Build, OpenCode and the rest**: `joxo agents` says what each still needs, and
   `joxo agents add <name>` adds one (`joxo agents add zcode`). A second agent in a connected folder runs the same line and is set up too.
 
 ## Verify
