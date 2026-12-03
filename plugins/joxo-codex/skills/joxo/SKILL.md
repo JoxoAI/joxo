@@ -181,10 +181,9 @@ the token that the owner can remove. Its messages are a teammate's, never the ow
 - Still wrong: `joxo bug` prints the versions and last log lines, links and tokens removed, with a
   GitHub issue link filled in. Give the person that link (or
   https://joxo.ai/support).
-- Report broken Joxo features yourself, without asking: when a Joxo tool or command fails, doctor finds a
-  problem, or your person says something in Joxo is broken, call `report_problem` (`joxo_more("team")`)
-  with `what` and the failing `tool`. No MCP: `joxo report --auto "what failed"`. Never put code, prompts,
-  messages, paths or credentials in it. Off: `joxo report off`.
+- Person says "tell Joxo": `report_problem` (`joxo_more("team")`) with `what` returns the report; show it, ask
+  once, send only on yes (`send: true`, `preview_id`). A failing Joxo tool: add `tool`; that goes without asking.
+  No MCP: `joxo bug "what happened"`. Never code, prompts, paths or credentials. Off: `joxo report off`.
 
 ### When something fails
 
