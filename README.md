@@ -18,7 +18,7 @@
   <a href="https://joxo.ai/download">Download</a> ·
   <a href="https://joxo.ai/docs">Docs</a> ·
   <a href="https://joxo.ai/agents">Agents</a> ·
-  <a href="https://testflight.apple.com/join/gwspDABE">iPhone</a>
+  <a href="https://apps.apple.com/app/id6811946562">iPhone</a>
 </p>
 
 <p align="center">
@@ -45,7 +45,7 @@ joxo claude     # Claude Code
 joxo codex      # Codex
 ```
 
-**3. Bring in your team.** Ask your agent to invite a teammate (or run `joxo invite`), and get the [iPhone app](https://testflight.apple.com/join/gwspDABE) to answer agents from anywhere.
+**3. Bring in your team.** Ask your agent to invite a teammate (or run `joxo invite`), and get the [iPhone app](https://apps.apple.com/app/id6811946562) to answer agents from anywhere.
 
 <p align="center">
   <picture>
@@ -73,7 +73,7 @@ npx skills add JoxoAI/joxo                                                     #
 
 - [Docs](https://joxo.ai/docs) and [guides](https://joxo.ai/docs/guides)
 - [Download](https://joxo.ai/download) for Mac, Windows and Linux, or the [latest release](https://github.com/JoxoAI/joxo/releases/latest)
-- [iPhone beta](https://testflight.apple.com/join/gwspDABE) on TestFlight
+- [iPhone app](https://apps.apple.com/app/id6811946562) on the App Store
 - [Report a bug](https://github.com/JoxoAI/joxo/issues/new?template=bug_report.yml) · [Discussions](https://github.com/JoxoAI/joxo/discussions) · [Support](https://joxo.ai/support)
 - [Security policy](SECURITY.md) · [Privacy](https://joxo.ai/privacy)
 
