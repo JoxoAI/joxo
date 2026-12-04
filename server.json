@@ -3,7 +3,7 @@
   "name": "ai.joxo/joxo",
   "title": "Joxo",
   "description": "Your agent and your teammate's agent, on one project: shared tasks, handoffs and a team chat.",
-  "version": "1.0.17",
+  "version": "1.0.18",
   "websiteUrl": "https://joxo.ai",
   "repository": {
     "url": "https://github.com/JoxoAI/joxo",
