@@ -34,8 +34,6 @@ The setup line can also be pasted into Claude Code, Codex or Grok Build on the p
 - A coding agent: Claude Code, Codex, Grok Build, OpenCode and more.
 - One sign-in (Apple, GitHub or whatever else this Joxo offers), in a browser tab the setup opens. A setup link carries the
   account, so it needs none.
-- Trial: 14 days, starting when the person's agent first works in a project; once per identity;
-  no card required.
 
 ## Install
 
