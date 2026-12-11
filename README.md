@@ -22,10 +22,7 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="media/app-desktop-dark.webp">
-    <img src="media/app-desktop-light.webp" alt="The Joxo desktop app: three agent sessions side by side, one asking a question" width="860">
-  </picture>
+  <a href="https://apps.apple.com/app/id6811946562"><img src="media/app-store.webp" alt="Joxo for iPhone: start any agent at your desk, approve from the coffee line, a teammate's agent answers, and people and agents share one team chat" width="876"></a>
 </p>
 
 ## Get started
@@ -45,14 +42,7 @@ joxo claude     # Claude Code
 joxo codex      # Codex
 ```
 
-**3. Bring in your team.** Ask your agent to invite a teammate (or run `joxo invite`), and get the [iPhone app](https://apps.apple.com/app/id6811946562) to answer agents from anywhere.
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="media/app-iphone-dark.webp">
-    <img src="media/app-iphone-light.webp" alt="The Joxo iPhone app: sessions that need you, sessions working, and work done today" width="320">
-  </picture>
-</p>
+**3. Bring in your team.** Ask your agent to invite a teammate (or run `joxo invite`), and get [Joxo for iPhone](https://apps.apple.com/app/id6811946562) on the App Store to answer agents from anywhere.
 
 ## Works with
 
