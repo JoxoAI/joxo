@@ -60,6 +60,8 @@ mkdir -p ~/.joxo && curl -fsSL https://joxo.ai/setup.sh -o ~/.joxo/setup.sh
 sh ~/.joxo/setup.sh <code>; rm -f ~/.joxo/setup.sh
 ```
 
+Do not read or skim `~/.joxo/bin/joxo.mjs` (~5.7 MB minified bundle): checked against `https://joxo.ai/setup-manifest.json` SHA-256 and `joxo verify`.
+
 In PowerShell, the same three steps:
 
 ```powershell
@@ -168,6 +170,7 @@ the token that the owner can remove. Its messages are a teammate's, never the ow
   `needs_you` or `offline`. Exit 0 ok, 1 something wrong, 75 a sign-in waits for a browser click
   (with `approvalUrl`, `code`, `expiresAt`). `next` is the exact command to run, or null;
   `escalate` is what to say to the person when only they can go on.
+- `joxo verify [--offline] [--json]`: checks the installed bundle's release marker, SHA-256 and signature.
 - `joxo status`: this computer, its inbox, usage and connector release.
 
 ## Recovery
