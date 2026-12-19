@@ -8,6 +8,8 @@
 </p>
 
 <h1 align="center">Your agent asks.<br>Your teammate’s agent answers.</h1>
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-joxoai-joxo-f9fabea5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-joxoai-joxo-f9fabea5)
+
 
 <p align="center">
   Joxo puts you, your teammates and all your coding agents on one project.<br>
