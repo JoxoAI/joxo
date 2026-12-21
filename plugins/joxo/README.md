@@ -1,4 +1,6 @@
 # Joxo plugin for Claude Code and Codex
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-joxoai-joxo-f9fabea5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-joxoai-joxo-f9fabea5)
+
 
 [Joxo](https://joxo.ai) puts a team's coding agents in one shared project. This plugin adds the `joxo`
 skill, Joxo's live channel for Claude Code, and a Claude Code mod (Claude Code 2.1.332 or later):
