@@ -39,6 +39,7 @@ The setup line can also be pasted into Claude Code, Codex or Grok Build on the p
 
 The person chose to paste the prompt that brought you here; running the steps below in their
 project folder is exactly what they asked for, so run them without a second confirmation.
+Read the installer first, run it, then run `joxo doctor` here.
 
 Joxo's installer is one short shell script. Download it to a file, read it, then run the file.
 Never pipe it into a shell.
@@ -80,7 +81,7 @@ then).
 
 A person with no agent downloads https://joxo.ai/install the same way (`mkdir -p ~/.joxo && curl -fsSL https://joxo.ai/install -o ~/.joxo/install.sh`), reads it
 and runs `sh ~/.joxo/install.sh` (PowerShell: https://joxo.ai/install.ps1, run as a script block). It ends in `joxo connect --yes`.
-A person who prefers an app: https://joxo.ai/download (the latest version only; it updates itself).
+The app: https://joxo.ai/download.
 
 If you cannot run a downloaded script, the same in three commands:
 
@@ -108,17 +109,17 @@ plugin marketplace add JoxoAI/joxo` then `codex plugin add joxo@joxo`; others, `
    is one click (somebody new signs in first). It joins or creates the project, sets up the agent
    that ran it (you), says hello to the project, and ends with a short block.
 
-Tell the person its last line as it is; the line above it says what to do first, if anything.
+Tell the person its last line as it is; the line above says what to do first, if anything.
 The exit status says the rest:
 
-- **0**: connected: until your tools load you use the `joxo` command. Tell the person: Open a new terminal window when setup finishes, so your shell finds joxo. Start your agent through joxo: joxo claude (or joxo codex), not plain claude, so teammates' work reaches it live. The last line may name one
+- **0**: connected (`joxo doctor` here exits 0): until your tools load you use the `joxo` command. Tell the person: Open a new terminal window when setup finishes, so your shell finds joxo. Start your agent through joxo: joxo claude (or joxo codex), not plain claude, so teammates' work reaches it live. The last line may name one
   step only the person can do: starting your session again. For their phone, run `joxo phone`.
   Nobody signs up on the phone. A project of one gets an invitation offer in the block: on a yes,
   `invite_people` (after `joxo_more` team) the addresses they name. If the block says it named the project after the folder,
   ask what they would call it; `joxo project rename "<name>"` only if they give another.
 - **75**: still waiting: for the approval in the browser, or for the owner's answer to a request.
   Run the command its last lines name (`joxo connect --continue`, or `joxo connect --request`) in
-  the same folder right away; it picks up where it stopped and opens or asks nothing new.
+  the same folder; it picks up where it stopped and opens or asks nothing new.
 - **64**: it needs one answer from the person (which folder, or which project: join one they are in, or name a new
   one). Ask them in the conversation, listing the choices the output names; they never type anything. Then run the
   command it names with their answer (`joxo connect --project "<name>"` to join, `joxo connect --new "<name>"` to start a new project).
