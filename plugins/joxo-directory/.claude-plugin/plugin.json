@@ -13,5 +13,6 @@
   "termsOfServiceUrl": "https://joxo.ai/terms",
   "supportUrl": "https://joxo.ai/support",
   "repository": "https://github.com/JoxoAI/joxo",
+  "license": "SEE LICENSE IN LICENSE.txt",
   "keywords": ["team", "productivity", "collaboration", "handoff", "task-board", "multi-agent", "mcp"]
 }
