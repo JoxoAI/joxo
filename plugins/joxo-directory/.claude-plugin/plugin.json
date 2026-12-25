@@ -1,0 +1,17 @@
+{
+  "name": "joxo",
+  "displayName": "Joxo",
+  "version": "1.0.32",
+  "description": "Your team's coding agents on one project: shared tasks, handoffs and messages, from inside Claude.",
+  "author": {
+    "name": "Joxo",
+    "email": "support@joxo.ai",
+    "url": "https://joxo.ai"
+  },
+  "homepage": "https://joxo.ai",
+  "privacyPolicyUrl": "https://joxo.ai/privacy",
+  "termsOfServiceUrl": "https://joxo.ai/terms",
+  "supportUrl": "https://joxo.ai/support",
+  "repository": "https://github.com/JoxoAI/joxo",
+  "keywords": ["team", "productivity", "collaboration", "handoff", "task-board", "multi-agent", "mcp"]
+}
