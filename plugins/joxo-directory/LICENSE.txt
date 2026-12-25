@@ -1,7 +1,7 @@
 Copyright (c) 2026 Joxo. All rights reserved.
 
-This repository holds the Joxo plugin for Claude Code and related files: plugin manifests, the Joxo
-setup skill, and images.
+This folder holds the Joxo plugin for Claude: its manifest, a skill, commands, a connector reference and
+an image.
 
 You may install and use the plugin to use Joxo, subject to the Joxo Terms at https://joxo.ai/terms.
 No other right is granted. Except as needed to install and use the plugin, you may not copy,
