@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "joxo": {
+    "joxo-web": {
       "type": "http",
       "url": "https://joxo.ai/api/mcp"
     }

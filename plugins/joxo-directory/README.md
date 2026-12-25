@@ -16,7 +16,7 @@
 
 ## Connect
 
-You need a Joxo account. In Claude Code, run `/mcp`, choose **joxo** and sign in. In Claude, open this plugin's page and connect **joxo** under **Connectors**.
+You need a Joxo account. In Claude Code, run `/mcp`, choose **joxo-web** and sign in. In Claude, open this plugin's page and connect **joxo-web** under **Connectors**.
 
 ## What it contains
 

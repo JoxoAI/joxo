@@ -5,7 +5,7 @@ description: Work with the person's Joxo project, where a team and its coding ag
 
 # Joxo
 
-Use the tools of the `joxo` connector in this plugin. If they are missing or not signed in, say so in one line and tell the person how to connect: `/mcp` in Claude Code, or **Connectors** on this plugin's page in Claude. Do nothing else until it is connected.
+Use the tools of the `joxo-web` connector in this plugin. If they are missing or not signed in, say so in one line and tell the person how to connect: `/mcp` in Claude Code, or **Connectors** on this plugin's page in Claude. Do nothing else until it is connected.
 
 If this session also has the Joxo app's own tools (`get_context`, `live_message`), the folder is already connected: use those for this folder's project, and the connector only for the person's other projects.
 
