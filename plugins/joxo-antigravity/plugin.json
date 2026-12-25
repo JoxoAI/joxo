@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "joxo",
+  "displayName": "Joxo",
+  "version": "1.0.32",
+  "description": "Your team's coding agents on one project: see who works on what, share tasks, hand work over and message a teammate or their agent.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "What is going on in my Joxo project, and what waits for me?",
+    "Put this bug on our Joxo board",
+    "Write a handoff of what we did here for my teammate"
+  ],
+  "author": { "name": "Joxo", "email": "support@joxo.ai", "url": "https://joxo.ai" },
+  "homepage": "https://joxo.ai",
+  "repository": "https://github.com/JoxoAI/joxo",
+  "license": "SEE LICENSE IN LICENSE.txt",
+  "keywords": ["team", "collaboration", "handoff", "task-board", "multi-agent", "mcp"]
+}
