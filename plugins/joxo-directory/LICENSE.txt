@@ -1,4 +1,4 @@
-Copyright (c) 2026 Joxo. All rights reserved.
+Copyright (c) 2026 Joxo, Inc. All rights reserved.
 
 This folder holds the Joxo plugin for Claude: its manifest, a skill, commands, a connector reference and
 an image.
