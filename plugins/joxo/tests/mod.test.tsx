@@ -5,16 +5,17 @@ import type { On } from 'claude-code'
 import { LONG_BODY, NOW_MS, QUIET, TEAM, json } from './fixtures'
 import { textOf, words } from './render-text'
 
-type Spy = { clock: { advance: (ms: number) => Promise<void> }; calls: { server: string; tool: string; args: Record<string, unknown> }[]; processes: number; toasts: string[]; statuses: (string | undefined)[]; looks: () => number }
+type Spy = { clock: { advance: (ms: number) => Promise<void> }; calls: { server: string; tool: string; args: Record<string, unknown> }[]; processes: number; prompts: { text: string }[]; surfaces: string[]; toasts: string[]; statuses: (string | undefined)[]; looks: () => number }
 
 /** A fake plugin server: answers `team_view` with a pulse and actions with the supplied result. */
 function world(on: On, pulses: unknown[], claim = { ok: true, text: 'Claimed' }, refuseAll?: string): Spy {
-  const spy: Spy = { clock: { advance: async () => undefined }, calls: [], processes: 0, toasts: [], statuses: [], looks: () => spy.calls.filter(c => c.tool === 'team_view').length }
+  const spy: Spy = { clock: { advance: async () => undefined }, calls: [], processes: 0, toasts: [], statuses: [], prompts: [], surfaces: [], looks: () => spy.calls.filter(c => c.tool === 'team_view').length }
   let look = 0
   spy.clock = mock.clock(on, { now: NOW_MS })
   mock.store(on, {})
   on('session.cwd', () => ({ value: '/work/launch' }))
-  on('session.surfaces', () => ({ value: [] }))
+  on('session.surfaces', () => ({ value: spy.surfaces as never }))
+  anyOn(on)('prompt.submit', (_$, e) => { spy.prompts.push(e as { text: string }); return { text: (e as { text: string }).text } })
   // The mod starts no program of its own: a count of every attempt, which the tests hold at zero.
   anyOn(on)('process.run', (_$, e, next) => { spy.processes += 1; return next(e) })
   on('mcp.call', (_$, e) => {
@@ -259,4 +260,55 @@ test('a server that is not running is quiet: no status entry and no "offline" in
   const quiet = await band($)
   expect(textOf(await quiet.drawn())).toBe('ENGINE')
   await quiet.unmount()
+})
+
+const report = ($: Engine, args: string) => $.command.run({ command: 'report', args } as Parameters<Engine['command']['run']>[0])
+/** A session that starts, as Claude Code does it; `taken`: names another command already has, which it refuses. */
+const start = async ($: Engine, on: On, taken: string[] = []) => {
+  const names: string[] = []
+  on('session.start', (_$, e) => ({ cwd: e.cwd }))
+  anyOn(on)('command.register', (_$, e) => {
+    const { name } = e as { name: string }
+    if (taken.includes(name)) return { deny: `/${name} refused: it is taken` }
+    names.push(name)
+    return { value: undefined }
+  })
+  await $.session.start({ cwd: '/', surface: 'terminal', isInteractive: true })
+  return names
+}
+const ASK = 'Use the joxo:report skill to report a problem with Joxo. '
+
+test('/report hands the person\'s words to the agent, once, after the command has ended', async ($, on) => {
+  const spy = world(on, [QUIET])
+  expect(await start($, on)).toEqual(['team', 'take', 'phone', 'report'])
+  spy.surfaces = ['terminal']
+  await report($, '  the listener stops  ')
+  expect(spy.prompts.length).toBe(0)
+  await spy.clock.advance(50)
+  expect(spy.prompts.map(p => p.text)).toEqual([`${ASK}What went wrong: the listener stops`])
+  await spy.clock.advance(5000)
+  expect(spy.prompts.length).toBe(1)
+  expect(spy.processes).toBe(0)
+})
+
+test('/report with no words asks for them; where nobody is there it submits nothing', async ($, on) => {
+  const spy = world(on, [QUIET])
+  await start($, on)
+  expect((await report($, 'x')).text).toBe('Run /joxo:report here.')
+  spy.surfaces = ['terminal']
+  await report($, '')
+  await spy.clock.advance(50)
+  expect(spy.prompts.map(p => p.text)).toEqual([`${ASK}Ask me what went wrong first.`])
+})
+
+test('a project\'s own /report stays the project\'s, and the rest of the start goes on', async ($, on) => {
+  const spy = world(on, [QUIET])
+  on('command.run', { command: 'report' }, () => ({ text: 'THEIRS' }))
+  expect(await start($, on, ['report'])).toEqual(['team', 'take', 'phone'])
+  await spy.clock.advance(100)
+  expect(spy.looks()).toBe(1)
+  spy.surfaces = ['terminal']
+  expect((await report($, 'x')).text).toBe('THEIRS')
+  await spy.clock.advance(50)
+  expect(spy.prompts.length).toBe(0)
 })
