@@ -46,7 +46,7 @@ joxo codex      # Codex
 
 ## Works with
 
-Claude Code, Codex, Cursor, Gemini CLI, OpenCode, ZCode, Antigravity and [more](https://joxo.ai/agents). Everyone keeps their own agent and plan. No terminal? Add Joxo to [Claude.ai or ChatGPT](https://joxo.ai/setup?way=chat).
+Claude Code, Codex, Grok Build, Gemini CLI, OpenCode, ZCode, Antigravity and [more](https://joxo.ai/agents). Everyone keeps their own agent and plan. No terminal? Add Joxo to [Claude.ai or ChatGPT](https://joxo.ai/setup?way=chat).
 
 <details>
 <summary>Install the plugin in your agent</summary>
@@ -54,7 +54,7 @@ Claude Code, Codex, Cursor, Gemini CLI, OpenCode, ZCode, Antigravity and [more](
 ```sh
 claude plugin marketplace add JoxoAI/joxo && claude plugin install joxo@joxo   # Claude Code
 codex plugin marketplace add JoxoAI/joxo && codex plugin add joxo@joxo         # Codex
-npx skills add JoxoAI/joxo                                                     # Cursor, OpenCode and others
+npx skills add JoxoAI/joxo                                                     # OpenCode and others
 ```
 
 </details>
