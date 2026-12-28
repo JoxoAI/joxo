@@ -5,9 +5,9 @@ description: Connect this project folder to Joxo with one command — it install
 
 # Joxo
 
-Joxo connects the coding-agent sessions a team already runs (Claude Code, Codex, Grok Build, OpenCode and
-24 more; the full list is at https://joxo.ai/agents) into one project: one memory, one team chat, shared
-tasks, handoffs, each person on their own subscription, with no API keys and no API billing. Conversations reach only your own phones, sealed; details: https://joxo.ai/privacy.
+Joxo connects the coding-agent sessions a team already runs (Claude Code, Codex, Antigravity CLI, OpenCode and
+24 more: https://joxo.ai/agents) into one project: one memory, one team chat, shared
+tasks, handoffs, each on their own subscription, with no API keys or API billing. Conversations reach only your own phones, sealed; details: https://joxo.ai/privacy.
 
 **Chat apps without a terminal** (Claude.ai, ChatGPT) cannot run the setup command; https://joxo.ai/install says
 what it does. There, Joxo is added as a connector, URL https://joxo.ai/api/mcp (Claude: Customize, Connectors, Add custom connector;
@@ -31,7 +31,7 @@ The setup line can also be pasted into Claude Code, Codex or Grok Build on the p
 
 - A project folder on macOS, Linux or Windows. Never the home folder: Joxo asks which folder instead.
 - Node.js 22.13 or newer. A computer with none gets it installed for Joxo alone.
-- A coding agent: Claude Code, Codex, Grok Build, OpenCode and more.
+- A coding agent: Claude Code, Codex, Antigravity CLI, OpenCode and more.
 - One sign-in (Apple, GitHub or whatever else this Joxo offers), in a browser tab the setup opens. A setup link carries the
   account, so it needs none.
 
@@ -106,7 +106,7 @@ plugin marketplace add JoxoAI/joxo` then `codex plugin add joxo@joxo`; others, `
 3. It installs the Joxo desktop app (`JOXO_NO_APP=1` skips it; a failure only warns).
 4. It runs `joxo connect <link>` in this folder. Without a setup link it opens
    https://joxo.ai/authorize: a browser already signed in on this computer finishes by itself, otherwise it
-   is one click (somebody new signs in first). It joins or creates the project, sets up the agent
+   is one click. It joins or creates the project, sets up the agent
    that ran it (you), says hello to the project, and ends with a short block.
 
 Tell the person its last line as it is; the line above says what to do first, if anything.
@@ -119,14 +119,14 @@ The exit status says the rest:
   ask what they would call it; `joxo project rename "<name>"` only if they give another.
 - **75**: still waiting: for the approval in the browser, or for the owner's answer to a request.
   Run the command its last lines name (`joxo connect --continue`, or `joxo connect --request`) in
-  the same folder; it picks up where it stopped and opens or asks nothing new.
+  the same folder; it picks up where it stopped.
 - **64**: it needs one answer from the person (which folder, or which project: join one they are in, or name a new
-  one). Ask them in the conversation, listing the choices the output names; they never type anything. Then run the
+  one). Ask them in the conversation, listing the choices the output names. Then run the
   command it names with their answer (`joxo connect --project "<name>"` to join, `joxo connect --new "<name>"` to start a new project).
   A folder is never joined silently to a project other people are in.
   Only if they ask for a starter kit: `--kit hackathon` (or another: `joxo help` lists them) after `--new`;
   `joxo project kit --undo` takes it back.
-- anything else: show the person the error; it names the fix.
+- else: show the person the error; it names the fix.
 
 On macOS and Linux `joxo` is `~/.local/bin/joxo`; while that folder is not on PATH,
 the output spells the command that way. Run it as written. It waits at most 100 seconds: never
@@ -135,6 +135,7 @@ wrap it in `timeout` or background it.
 Whenever nobody is at its terminal (always when you run it, browser or not; SSH, containers,
 sandboxes and CI too) it prints the sign-in link, the expiry and one sentence: `Tell the
 person: open <link> and sign in to finish (nothing to type, expires in N minutes).` Say it to the person as a link. With no browser it returns within seconds with exit 75 and the command to run next.
+If the last line is `Joxo is installed. In your project folder, run: … connect`, run that command: it prints the link.
 Never run setup in a public CI log (the link, valid 15 minutes, would sit in it): use a join token.
 `--json` (also on `joxo login`) prints one object on stdout: `{ ok, state, approvalUrl, code,
 expiresAt, next, tell }`; `next` is the exact command to run.
