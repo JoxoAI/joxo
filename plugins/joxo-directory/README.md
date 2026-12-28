@@ -24,7 +24,7 @@ If Joxo stops answering, sign in again the same way. Still stuck: support@joxo.a
 
 One skill, three commands and Joxo's hosted connector, `https://joxo.ai/api/mcp`. It has no hooks and runs no program on your computer.
 
-The connector gets only what Claude sends in a Joxo tool call: the task, message, handoff or invitation you ask for, or the project you ask about. It acts as you, in projects you belong to.
+Of your conversation, the connector gets only what Claude puts into a Joxo tool call: the task, message, handoff or invitation you ask for, or the project you ask about. It acts as you, in projects you belong to.
 
 To connect your computer's own agents to a project, install the Joxo app from https://joxo.ai/install.
 
