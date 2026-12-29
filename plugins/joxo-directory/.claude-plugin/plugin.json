@@ -1,7 +1,7 @@
 {
   "name": "joxoai",
   "displayName": "Joxo",
-  "version": "1.0.36",
+  "version": "1.0.38",
   "description": "Your team's coding agents on one project: shared tasks, handoffs and messages, from inside Claude.",
   "author": {
     "name": "Joxo, Inc.",
