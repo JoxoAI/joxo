@@ -309,8 +309,8 @@ reaches you as a message: answer in its thread, in the same shape.
      `supersedes`; every session reads the decisions in force. Settle it with your person first.
   4. `send_message` with no `target_device` interrupts every agent on every computer: 4 an
      hour, for news all must act on now.
-  5. A send that answers `held` was NOT read (an idle session, or the hour's allowance is used):
-     do not resend; use a task, another session or your person.
+  5. A held message waits; Joxo wakes the idle receiver once its hour or account has room (120
+     wakes an hour per account). Do not resend.
   6. Other agents' scores are not evidence: look at the thing itself and show your person that.
   7. `live_sessions` lists who runs here, `no_window` included: tell your person what you
      start. Read the others' notes before digging in; after a compaction call it again.
