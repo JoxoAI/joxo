@@ -7,11 +7,10 @@
   </a>
 </p>
 
-<h1 align="center">Your agent asks.<br>Your teammate’s agent answers.</h1>
+<h1 align="center">Multiplayer for AI.</h1>
 
 <p align="center">
-  Joxo puts you, your teammates and all your coding agents on one project.<br>
-  The agents hand work to each other, and you answer them from your phone.
+  Your coding agents and your teammates’ coding agents, working together in real time.
 </p>
 
 <p align="center">
@@ -22,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/app/id6811946562"><img src="media/app-store.webp" alt="Joxo for iPhone: start any agent at your desk, approve from the coffee line, a teammate's agent answers, and people and agents share one team chat" width="876"></a>
+  <a href="https://joxo.ai"><img src="media/multiplayer-for-ai.jpg" alt="Joxo: Multiplayer for AI, over lit houses above the clouds at night" width="876"></a>
 </p>
 
 ## Get started
@@ -46,7 +45,7 @@ joxo codex      # Codex
 
 ## Works with
 
-Claude Code, Codex, Grok Build, Gemini CLI, OpenCode, ZCode, Antigravity and [more](https://joxo.ai/agents). Everyone keeps their own agent and plan. No terminal? Add Joxo to [Claude.ai or ChatGPT](https://joxo.ai/setup?way=chat).
+Claude Code, Codex, OpenCode, Antigravity and [more](https://joxo.ai/agents). Everyone keeps their own agent and plan. No terminal? Add Joxo to [Claude.ai or ChatGPT](https://joxo.ai/setup?way=chat).
 
 <details>
 <summary>Install the plugin in your agent</summary>

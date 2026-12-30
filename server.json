@@ -5,6 +5,15 @@
   "description": "Your agent and your teammate's agent, on one project: shared tasks, handoffs and a team chat.",
   "version": "1.0.38",
   "websiteUrl": "https://joxo.ai",
+  "icons": [
+    {
+      "src": "https://joxo.ai/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/JoxoAI/joxo",
     "source": "github"
