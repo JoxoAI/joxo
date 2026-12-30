@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://joxo.ai"><img src="media/multiplayer-for-ai.jpg" alt="Joxo: Multiplayer for AI, over lit houses above the clouds at night" width="876"></a>
+  <a href="https://apps.apple.com/app/id6811946562"><img src="media/app-store.webp" alt="Joxo for iPhone: start any agent at your desk, your computer's screen in your pocket, a teammate's agent answers, work gets merged, and people and agents share one team chat" width="876"></a>
 </p>
 
 ## Get started
