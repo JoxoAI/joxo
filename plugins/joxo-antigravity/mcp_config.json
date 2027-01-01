@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "joxo": { "url": "https://joxo.ai/api/mcp" }
+  }
+}
