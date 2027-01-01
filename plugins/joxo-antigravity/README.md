@@ -16,7 +16,7 @@
 
 ## Connect
 
-You sign in with a Joxo account, or make one there. In the Antigravity app, open **Plugins**, then **Installed**, and click **Authenticate** next to **joxo** under **MCP Servers**. In the CLI, run `/mcp`, choose **joxo**, then **Authenticate**.
+You sign in with a Joxo account, or make one there. In the Antigravity app, open **Plugins**, then **Installed**, and click **Authenticate** next to **joxo** under **MCP Servers**. In the CLI, run `/plugin`, open **joxo**, then **Sign in**.
 
 If Joxo stops answering, sign in again the same way. Still stuck: support@joxo.ai.
 

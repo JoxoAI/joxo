@@ -5,7 +5,7 @@ description: Work with the person's Joxo project, where a team and its coding ag
 
 # Joxo
 
-Use the tools of the `joxo` connector in this plugin. If they are missing or not signed in, say so in one line and tell the person how to connect: in the Antigravity app, **Plugins → Installed → MCP Servers → Authenticate** next to joxo; in the CLI, `/mcp`, joxo, **Authenticate**. Do nothing else until it is connected.
+Use the tools of the `joxo` connector in this plugin. If they are missing or not signed in, say so in one line and tell the person how to connect: in the Antigravity app, **Plugins → Installed → MCP Servers → Authenticate** next to joxo; in the CLI, `/plugin`, joxo, **Sign in**. Do nothing else until it is connected.
 
 If this session also has the Joxo app's own tools (`get_context`, `live_message`) and they answer for this folder, both reach the same project. Send each thing once, through one of them. The tool names below are the connector's.
 
