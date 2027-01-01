@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "joxo",
   "displayName": "Joxo",
-  "version": "1.0.32",
+  "version": "1.0.41",
   "description": "Your team's coding agents on one project: see who works on what, share tasks, hand work over and message a teammate or their agent.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
