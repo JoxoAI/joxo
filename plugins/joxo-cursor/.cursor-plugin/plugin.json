@@ -1,0 +1,36 @@
+{
+  "name": "joxo",
+  "displayName": "Joxo",
+  "version": "1.0.41",
+  "description": "Your team and its coding agents on one project: see who works on what, share tasks, post handoffs, and message teammates or their agents.",
+  "author": {
+    "name": "Joxo, Inc.",
+    "email": "support@joxo.ai"
+  },
+  "publisher": "Joxo, Inc.",
+  "homepage": "https://joxo.ai",
+  "repository": "https://github.com/JoxoAI/joxo",
+  "license": "SEE LICENSE IN LICENSE",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "joxo",
+    "team",
+    "collaboration",
+    "handoff",
+    "task-board",
+    "multi-agent",
+    "mcp"
+  ],
+  "category": "collaboration",
+  "tags": [
+    "team",
+    "collaboration",
+    "handoff",
+    "task-board",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "rules": "./rules/",
+  "commands": "./commands/",
+  "mcpServers": "./mcp.json"
+}
