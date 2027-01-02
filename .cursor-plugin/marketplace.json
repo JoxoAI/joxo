@@ -1,0 +1,18 @@
+{
+  "name": "joxo",
+  "owner": {
+    "name": "Joxo, Inc.",
+    "email": "support@joxo.ai"
+  },
+  "metadata": {
+    "description": "Multiplayer for AI coding agents: shared tasks, handoffs, and team chat on one project.",
+    "version": "1.0.41"
+  },
+  "plugins": [
+    {
+      "name": "joxo",
+      "source": "./plugins/joxo-cursor",
+      "description": "Your team and its coding agents on one project: see who works on what, share tasks, post handoffs, and message teammates or their agents."
+    }
+  ]
+}
